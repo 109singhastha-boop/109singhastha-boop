@@ -33,7 +33,3 @@ US Patent (Filed, Under Review) — High-Dimensional Image Similarity Search & R
 
 Python LangChain LangGraph CrewAI RAG TensorFlow PyTorch OpenCV FastAPI Flask Django Docker Kubernetes AWS
 
-📫 Contact
-
-📊 GitHub Stats
-
